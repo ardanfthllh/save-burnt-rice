@@ -1,4 +1,4 @@
-"""Save the Burnt Rice: A Three-Step Kitchen Rescue - make.fun entry.
+"""Save the Burnt Rice: A Three-Step Kitchen Rescue - a make.fun bounty entry.
 
 Gate from the kit: /output/entry.txt is UTF-8 text of 1 to 280
 characters. The brief adds: exactly three short steps in English to
